@@ -16,5 +16,16 @@ namespace myapp01
         {
             InitializeComponent();
         }
+
+        private void btn_Click(object sender, EventArgs e)
+        {
+            string nombre = txtNombre.Text;
+            MessageBox.Show("el nombre es " + nombre);
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
