@@ -1,0 +1,10 @@
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.csproj.AssemblyReference.cache
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.Form1.resources
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.Properties.Resources.resources
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.csproj.GenerateResource.cache
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.csproj.CoreCompileInputs.cache
+C:\app\myapp\myapp01\myapp01\bin\Debug\myapp01.exe.config
+C:\app\myapp\myapp01\myapp01\bin\Debug\myapp01.exe
+C:\app\myapp\myapp01\myapp01\bin\Debug\myapp01.pdb
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.exe
+C:\app\myapp\myapp01\myapp01\obj\Debug\myapp01.pdb
