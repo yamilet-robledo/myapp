@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -13,6 +14,9 @@ namespace myapp01
     public partial class Form1 : Form
     {
         bool save = false;
+        string path;
+
+      //  bool cambios = false;
         public Form1()
         {
             InitializeComponent();
@@ -26,6 +30,7 @@ namespace myapp01
 
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
+            guardarComoToolStripMenuItem.Enabled = true;
 
         }
 
@@ -38,9 +43,11 @@ namespace myapp01
         {
             //  DialogResult ds;
             //  ds = ofpabrir.ShowDialog();
-
             if (opfabrir.ShowDialog() == DialogResult.OK)
             {
+                // a.LoadFile(opfabrir.FileName, RichTextBoxStreamType.PlainText);
+                path = opfabrir.FileName;
+                save=true;
                 a.LoadFile(opfabrir.FileName, RichTextBoxStreamType.PlainText);
             }
         }
@@ -51,9 +58,43 @@ namespace myapp01
             {
                 if (sfdguardar.ShowDialog() == DialogResult.OK)
                 {
+                    path = sfdguardar.FileName;
                     save = true;
                 }
             }
+            a.SaveFile(path,RichTextBoxStreamType.PlainText) ;
+            guardarComoToolStripMenuItem.Enabled = false;
+        }
+
+        private void rctTexto_TextChange(object sender, EventArgs e)
+        {
+            guardarComoToolStripMenuItem.Enabled = true;
+        }
+
+        private void guardarComoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            if (sfdguardar.ShowDialog()==DialogResult.OK)
+            {
+                path = sfdguardar.FileName;
+                
+                a.SaveFile(path, RichTextBoxStreamType.PlainText) ;
+                guardarComoToolStripMenuItem.Enabled = true;
+                save = true;
+            }
+        }
+
+        private void nuevoToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            a.Clear();
+            rctTexto.Focus();
+            path = "";
+            save = false;
+          //  guardarComoToolStripMenuItem.Enabled = true;
+        }
+
+        private void salirToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.Close();   
         }
     }
 }
